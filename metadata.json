@@ -1,0 +1,6 @@
+{
+  "name": "OncoProg",
+  "description": "Breast cancer progression prediction and clinical decision-support platform featuring survival curve estimation, cohort-routed ensemble modeling, batch CSV scoring, and personalized treatment pathways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
